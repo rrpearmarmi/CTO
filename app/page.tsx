@@ -1,5 +1,5 @@
-import AdvancedWaitlistPage from '@/components/AdvancedWaitlistPage'
+import WaitlistPage from '@/components/WaitlistPage'
 
 export default function Home() {
-  return <AdvancedWaitlistPage />
+  return <WaitlistPage />
 }
